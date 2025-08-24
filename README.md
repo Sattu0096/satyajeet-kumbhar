@@ -212,4 +212,13 @@ Step 10 : Congfiguring nginx Root Directory
 
 
 
-<img width="754" height="859" alt="Screenshot (24)" src="https://github.com/user-attachments/assets/65107838-e451-42b1-9610-a5c8b80e2e98" />
+<img width="754" height="859" alt="Screenshot (24)" src="https://github.com/user-attachments/assets/66fbf15c-603c-4672-8c62-7fca21fc94d5" />
+
+
+### summary 
+
+
+    This Project demonstrates the deployment of a static website on an amazon linux ec2 instance using nginx. it
+    involves launching an ec2 instance, installing and confuguring the web browser,uploading the wwebsitefiles,and
+    accessing the site through its public IP address.
+    
