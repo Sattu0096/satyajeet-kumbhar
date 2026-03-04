@@ -1,4 +1,4 @@
-# Deploying My First Website (instagram Clone)
+# Deploying (instagram Clone)
 _______________________________________________
 ### Introduction
  This project represent my  first experiance in deploying a website. I created and hosted a simple Instagram-
